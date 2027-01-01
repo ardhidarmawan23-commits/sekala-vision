@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SKALA VISION — Visual, Creative Lab, Graduation &amp; Journal Berdua</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300..800;1,400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigasi Atas -->
+  <header class="navbar" id="navbar">
+    <a href="#" class="logo" aria-label="Beranda SKALA VISION">
+      <img src="assets/icons/logo-sekala-vision.png" alt="Logo SKALA VISION" class="logo-img" />
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#stories">Stories</a>
+      <a href="#about">Divisions</a>
+      <a href="#contact" class="nav-cta">Please Contact Me</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Hero Slider (Full Width) -->
+  <section class="hero" id="hero">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide active" style="background-image: url('assets/photos/hero-visual.jpeg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-caption">
+          <p class="hero-kicker">SEKALA VISUAL</p>
+          <h1>TIMELESS WEDDING STORIES</h1>
+          <p class="hero-sub">DOCUMENTING YOUR MOST CHERISHED DAY</p>
+        </div>
+      </div>
+
+      <div class="hero-slide" style="background-image: url('assets/photos/hero-graduation.jpeg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-caption">
+          <p class="hero-kicker">SEKALA GRADUATION</p>
+          <h1>A NEW CHAPTER BEGINS</h1>
+          <p class="hero-sub">HONEST MOMENTS &amp; PROUD MILESTONES</p>
+        </div>
+      </div>
+
+      <div class="hero-slide" style="background-image: url('assets/photos/hero-journal.jpeg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-caption">
+          <p class="hero-kicker">JOURNAL BERDUA BY SEKALA</p>
+          <h1>BEHIND THE SCENES OF LOVE</h1>
+          <p class="hero-sub">WEDDING CONTENT CREATOR</p>
+        </div>
+      </div>
+
+      <div class="hero-slide" style="background-image: url('assets/photos/hero-lab.jpeg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-caption">
+          <p class="hero-kicker">SEKALA CREATIVE LAB</p>
+          <h1>BRANDS &amp; EXPERIENCES</h1>
+          <p class="hero-sub">SOCIAL MEDIA MANAGEMENT &amp; EVENT DOCUMENTATION</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="hero-arrow prev" id="heroPrev" aria-label="Slide sebelumnya">&#8249;</button>
+    <button class="hero-arrow next" id="heroNext" aria-label="Slide berikutnya">&#8250;</button>
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <!-- Feed Cerita / Portofolio Per Klien (1 Foto Utama + Galeri Penuh di Lightbox) -->
+  <main class="stories-section" id="stories">
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="visual">Sekala Visual</button>
+      <button class="filter-btn" data-category="graduation">Sekala Graduation</button>
+      <button class="filter-btn" data-category="journal">Journal Berdua</button>
+      <button class="filter-btn" data-category="lab">Creative Lab</button>
+    </div>
+
+    <!-- Klien 1: Reva Unisri -->
+    <article
+      class="story-card"
+      data-category="graduation"
+      data-folder="assets/photos/reva-unisri"
+      data-count="13"
+      data-ext="jpg"
+    >
+      <div class="story-media single-portrait">
+        <img src="assets/photos/reva-unisri/01.jpg" alt="Reva Unisri" class="lightbox-trigger" data-index="0" />
+      </div>
+      <div class="story-meta">
+        <div class="story-date">
+          <span class="dash"></span>
+          <div>
+            <strong>01</strong>
+            <small>JAN 2027</small>
+          </div>
+        </div>
+        <div class="story-info">
+          <p class="story-category">SEKALA GRADUATION · WISUDA</p>
+          <h2>REVA — UNISRI</h2>
+          <p class="story-credit">CAPTURED BY SEKALA GRADUATION</p>
+          <p class="story-desc">Rangkaian potret kelulusan penuh cerita dengan bingkai 3:4 portrait yang konsisten.</p>
+          <button type="button" class="btn-outline open-gallery-btn">Open Gallery</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Klien 2: Wahyu UGM -->
+    <article
+      class="story-card"
+      data-category="graduation"
+      data-folder="assets/photos/wahyu-ugm"
+      data-count="20"
+      data-ext="jpg"
+    >
+      <div class="story-media single-portrait">
+        <img src="assets/photos/wahyu-ugm/01.jpg" alt="Wahyu UGM" class="lightbox-trigger" data-index="0" />
+      </div>
+      <div class="story-meta">
+        <div class="story-date">
+          <span class="dash"></span>
+          <div>
+            <strong>01</strong>
+            <small>JAN 2027</small>
+          </div>
+        </div>
+        <div class="story-info">
+          <p class="story-category">SEKALA GRADUATION · WISUDA</p>
+          <h2>WAHYU — UGM</h2>
+          <p class="story-credit">CAPTURED BY SEKALA GRADUATION</p>
+          <p class="story-desc">Dokumentasi hari wisuda yang menangkap hangatnya perayaan dan langkah baru.</p>
+          <button type="button" class="btn-outline open-gallery-btn">Open Gallery</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Klien 3: Arni Aprelia -->
+    <article
+      class="story-card"
+      data-category="graduation"
+      data-folder="assets/photos/arni-aprelia"
+      data-count="20"
+      data-ext="jpg"
+    >
+      <div class="story-media single-portrait">
+        <img src="assets/photos/arni-aprelia/01.jpg" alt="Arni Aprelia" class="lightbox-trigger" data-index="0" />
+      </div>
+      <div class="story-meta">
+        <div class="story-date">
+          <span class="dash"></span>
+          <div>
+            <strong>01</strong>
+            <small>JAN 2027</small>
+          </div>
+        </div>
+        <div class="story-info">
+          <p class="story-category">SEKALA GRADUATION · WISUDA</p>
+          <h2>ARNI APRELIA</h2>
+          <p class="story-credit">CAPTURED BY SEKALA GRADUATION</p>
+          <p class="story-desc">Potret kelulusan bergaya editorial dengan nuansa bersih dan ekspresi natural.</p>
+          <button type="button" class="btn-outline open-gallery-btn">Open Gallery</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Klien 4: Ery Gunawan -->
+    <article
+      class="story-card"
+      data-category="graduation"
+      data-folder="assets/photos/ery-gunawan"
+      data-count="20"
+      data-ext="jpg"
+    >
+      <div class="story-media single-portrait">
+        <img src="assets/photos/ery-gunawan/01.jpg" alt="Ery Gunawan" class="lightbox-trigger" data-index="0" />
+      </div>
+      <div class="story-meta">
+        <div class="story-date">
+          <span class="dash"></span>
+          <div>
+            <strong>01</strong>
+            <small>JAN 2027</small>
+          </div>
+        </div>
+        <div class="story-info">
+          <p class="story-category">SEKALA GRADUATION · WISUDA</p>
+          <h2>ERY GUNAWAN</h2>
+          <p class="story-credit">CAPTURED BY SEKALA GRADUATION</p>
+          <p class="story-desc">Sesi dokumentasi wisuda dengan komposisi terarah dan suasana hangat.</p>
+          <button type="button" class="btn-outline open-gallery-btn">Open Gallery</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Klien 5: Fonda Gabriele Rahmaya -->
+    <article
+      class="story-card"
+      data-category="graduation"
+      data-folder="assets/photos/fonda-gabriele-rahmaya"
+      data-count="20"
+      data-ext="jpg"
+    >
+      <div class="story-media single-portrait">
+        <img src="assets/photos/fonda-gabriele-rahmaya/01.jpg" alt="Fonda Gabriele Rahmaya" class="lightbox-trigger" data-index="0" />
+      </div>
+      <div class="story-meta">
+        <div class="story-date">
+          <span class="dash"></span>
+          <div>
+            <strong>01</strong>
+            <small>JAN 2027</small>
+          </div>
+        </div>
+        <div class="story-info">
+          <p class="story-category">SEKALA GRADUATION · WISUDA</p>
+          <h2>FONDA GABRIELE RAHMAYA</h2>
+          <p class="story-credit">CAPTURED BY SEKALA GRADUATION</p>
+          <p class="story-desc">Rangkaian momen wisuda yang merayakan pencapaian penuh makna.</p>
+          <button type="button" class="btn-outline open-gallery-btn">Open Gallery</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Klien 6: Gandhung Andonowarih -->
+    <article
+      class="story-card"
+      data-category="graduation"
+      data-folder="assets/photos/gandhung-andonowarih"
+      data-count="20"
+      data-ext="jpg"
+    >
+      <div class="story-media single-portrait">
+        <img src="assets/photos/gandhung-andonowarih/01.jpg" alt="Gandhung Andonowarih" class="lightbox-trigger" data-index="0" />
+      </div>
+      <div class="story-meta">
+        <div class="story-date">
+          <span class="dash"></span>
+          <div>
+            <strong>01</strong>
+            <small>JAN 2027</small>
+          </div>
+        </div>
+        <div class="story-info">
+          <p class="story-category">SEKALA GRADUATION · WISUDA</p>
+          <h2>GANDHUNG ANDONOWARIH</h2>
+          <p class="story-credit">CAPTURED BY SEKALA GRADUATION</p>
+          <p class="story-desc">Dokumentasi kelulusan dengan gaya bercerita yang tenang dan autentik.</p>
+          <button type="button" class="btn-outline open-gallery-btn">Open Gallery</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Klien 7: Nurul Rahmawati -->
+    <article
+      class="story-card"
+      data-category="graduation"
+      data-folder="assets/photos/nurul-rahmawati"
+      data-count="20"
+      data-ext="jpg"
+    >
+      <div class="story-media single-portrait">
+        <img src="assets/photos/nurul-rahmawati/01.jpg" alt="Nurul Rahmawati" class="lightbox-trigger" data-index="0" />
+      </div>
+      <div class="story-meta">
+        <div class="story-date">
+          <span class="dash"></span>
+          <div>
+            <strong>01</strong>
+            <small>JAN 2027</small>
+          </div>
+        </div>
+        <div class="story-info">
+          <p class="story-category">SEKALA GRADUATION · WISUDA</p>
+          <h2>NURUL RAHMAWATI</h2>
+          <p class="story-credit">CAPTURED BY SEKALA GRADUATION</p>
+          <p class="story-desc">Potret kelulusan yang merangkum senyum dan kebanggaan keluarga.</p>
+          <button type="button" class="btn-outline open-gallery-btn">Open Gallery</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Klien 8: Oktavia Pramudya -->
+    <article
+      class="story-card"
+      data-category="graduation"
+      data-folder="assets/photos/oktavia-pramudya"
+      data-count="20"
+      data-ext="jpg"
+    >
+      <div class="story-media single-portrait">
+        <img src="assets/photos/oktavia-pramudya/01.jpg" alt="Oktavia Pramudya" class="lightbox-trigger" data-index="0" />
+      </div>
+      <div class="story-meta">
+        <div class="story-date">
+          <span class="dash"></span>
+          <div>
+            <strong>01</strong>
+            <small>JAN 2027</small>
+          </div>
+        </div>
+        <div class="story-info">
+          <p class="story-category">SEKALA GRADUATION · WISUDA</p>
+          <h2>OKTAVIA PRAMUDYA</h2>
+          <p class="story-credit">CAPTURED BY SEKALA GRADUATION</p>
+          <p class="story-desc">Rangkaian foto wisuda yang rapi dan berkarakter dalam format 3:4.</p>
+          <button type="button" class="btn-outline open-gallery-btn">Open Gallery</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Klien 9: Muhammad Raffa Putra Oktama -->
+    <article
+      class="story-card"
+      data-category="graduation"
+      data-folder="assets/photos/muhammad-raffa-putra-oktama"
+      data-count="20"
+      data-ext="jpg"
+    >
+      <div class="story-media single-portrait">
+        <img src="assets/photos/muhammad-raffa-putra-oktama/01.jpg" alt="Muhammad Raffa Putra Oktama" class="lightbox-trigger" data-index="0" />
+      </div>
+      <div class="story-meta">
+        <div class="story-date">
+          <span class="dash"></span>
+          <div>
+            <strong>01</strong>
+            <small>JAN 2027</small>
+          </div>
+        </div>
+        <div class="story-info">
+          <p class="story-category">SEKALA GRADUATION · WISUDA</p>
+          <h2>MUHAMMAD RAFFA PUTRA OKTAMA</h2>
+          <p class="story-credit">CAPTURED BY SEKALA GRADUATION</p>
+          <p class="story-desc">Dokumentasi momen wisuda dengan nuansa modern dan berkesan.</p>
+          <button type="button" class="btn-outline open-gallery-btn">Open Gallery</button>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- About & Divisions Section -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <p class="story-category">ABOUT SEKALA VISION</p>
+      <h2>One Vision, Four Creative Stories</h2>
+      <p style="margin-bottom: 40px;">
+        <strong>SEKALA VISION</strong> menaungi empat lini kreatif yang saling melengkapi—dari perayaan pribadi hingga pertumbuhan brand:
+      </p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; text-align: left;">
+        <div>
+          <p class="story-category" style="margin-bottom: 6px;">01 · SEKALA VISUAL</p>
+          <p style="font-size: 0.85rem;">Fokus pada fotografi dan visual cerita pernikahan (<em>wedding</em>).</p>
+        </div>
+        <div>
+          <p class="story-category" style="margin-bottom: 6px;">02 · SEKALA CREATIVE LAB</p>
+          <p style="font-size: 0.85rem;">Pengelolaan media sosial (<em>social media management</em>) dan dokumentasi <em>event</em>.</p>
+        </div>
+        <div>
+          <p class="story-category" style="margin-bottom: 6px;">03 · SEKALA GRADUATION</p>
+          <p style="font-size: 0.85rem;">Sesi pemotretan wisuda personal, pasangan, maupun keluarga.</p>
+        </div>
+        <div>
+          <p class="story-category" style="margin-bottom: 6px;">04 · JOURNAL BERDUA BY SEKALA</p>
+          <p style="font-size: 0.85rem;">Layanan <em>wedding content creator</em> untuk momen autentik siap tayang.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Footer (Artboard 22 Layout) -->
+  <footer class="contact-artboard" id="contact">
+    <div class="contact-left">
+      <div class="contact-top">
+        <p class="contact-eyebrow">if you are interested in our services or have something to ask,</p>
+        <h2 class="contact-headline">
+          Please<br />
+          Contact<br />
+          Us:
+        </h2>
+      </div>
+
+      <div class="contact-bottom">
+        <div class="contact-brand-note">
+          <p class="contact-brand-name">SEKALA VISION</p>
+          <p class="contact-special-note">TERBUKA UNTUK LAYANAN KHUSUS!</p>
+        </div>
+
+        <div class="contact-socials">
+          <a href="https://instagram.com/riyanffadd" target="_blank" rel="noopener" class="contact-row">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect>
+                <circle cx="12" cy="12" r="4.2"></circle>
+                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </span>
+            <span>@RIYANFFADD // @SE.KALAVISUAL</span>
+          </a>
+
+          <a href="https://wa.me/62882006655123?text=Halo%20SEKALA%20VISION%2C%20saya%20tertarik%20bertanya%20tentang%20layanan%20kalian" target="_blank" rel="noopener" class="contact-row">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.7-4.1A8.5 8.5 0 1 1 20.5 11.5Z"></path>
+                <path d="M9.2 8.8c.2-.5.5-.5.8-.5h.7c.2 0 .5.1.6.4l.8 1.9c.1.3.1.6-.1.8l-.5.6c-.2.2-.2.4 0 .7.3.6.9 1.4 1.8 2.1.9.7 1.7 1 2.2 1.2.3.1.5 0 .7-.2l.6-.7c.2-.2.5-.2.8-.1l1.8.8c.3.1.4.4.4.6 0 .4-.1 1.2-.6 1.7-.5.5-1.2.7-1.9.7-.9 0-2.3-.3-4-1.4-1.7-1.1-3-2.7-3.7-4.2-.7-1.5-.8-2.8-.5-3.6.2-.5.5-.8.8-1Z"></path>
+              </svg>
+            </span>
+            <span>0882-0066-55123</span>
+          </a>
+        </div>
+      </div>
+
+      <p class="copyright-artboard">&copy; 2027 SEKALA VISION. All rights reserved.</p>
+    </div>
+
+    <div class="contact-right" style="background-image: url('assets/photos/hero-visual.jpeg');">
+      <div class="contact-right-overlay"></div>
+      <div class="contact-right-glow"></div>
+      <img src="assets/icons/logo-sekala-vision.png" alt="Logo SKALA VISION" class="contact-right-logo" />
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal Multi-Foto Per Klien -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Foto sebelumnya">&#8249;</button>
+    <div class="lightbox-stage">
+      <img id="lightboxImg" src="" alt="Preview foto klien" />
+      <p class="lightbox-counter" id="lightboxCounter"></p>
+    </div>
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Foto berikutnya">&#8250;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
