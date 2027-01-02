@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import ClientReviews from './components/ClientReviews'
 import Footer from './components/Footer'
 import GalleryGrid from './components/GalleryGrid'
 import Header from './components/Header'
@@ -69,6 +70,8 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        <ClientReviews />
       </main>
 
       <Footer onSelectDivision={handleSelectDivision} />
