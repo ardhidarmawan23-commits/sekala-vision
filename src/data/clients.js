@@ -27,9 +27,9 @@ export const LOGO_PATH = publicAsset('assets/icons/logo-sekala-vision.png')
 export const DIVISIONS = [
   { id: 'Semua', label: 'Semua Karya' },
   { id: 'Graduation', label: 'Graduation' },
-  { id: 'Journal', label: 'Journal' },
-  { id: 'Lab', label: 'Lab' },
   { id: 'Visual', label: 'Visual' },
+  { id: 'Lab', label: 'Lab' },
+  { id: 'Journal', label: 'Journal' },
 ]
 
 export const HERO_SLIDES = [
@@ -43,13 +43,13 @@ export const HERO_SLIDES = [
     objectPosition: '50% 45%',
   },
   {
-    id: 'journal',
-    division: 'Journal',
-    title: 'Cerita yang Tumbuh dari Detail dan Emosi',
+    id: 'visual',
+    division: 'Visual',
+    title: 'Estetika Sinematik untuk Momen Sakral',
     subtitle:
-      'Rekaman momen jujur penuh kehangatan dalam narasi visual yang abadi.',
-    image: publicAsset('assets/photos/hero-journal.jpg'),
-    objectPosition: '50% 50%',
+      'Komposisi dramatis dengan arahan artistik terukur untuk pasangan dan proyek komersial.',
+    image: publicAsset('assets/photos/hero-visual.jpg'),
+    objectPosition: '50% 45%',
   },
   {
     id: 'lab',
@@ -61,13 +61,13 @@ export const HERO_SLIDES = [
     objectPosition: '50% 48%',
   },
   {
-    id: 'visual',
-    division: 'Visual',
-    title: 'Estetika Sinematik untuk Momen Sakral',
+    id: 'journal',
+    division: 'Journal',
+    title: 'Cerita yang Tumbuh dari Detail dan Emosi',
     subtitle:
-      'Komposisi dramatis dengan arahan artistik terukur untuk pasangan dan proyek komersial.',
-    image: publicAsset('assets/photos/hero-visual.jpg'),
-    objectPosition: '50% 45%',
+      'Rekaman momen jujur penuh kehangatan dalam narasi visual yang abadi.',
+    image: publicAsset('assets/photos/hero-journal.jpg'),
+    objectPosition: '50% 50%',
   },
 ]
 
