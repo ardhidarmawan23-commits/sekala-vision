@@ -1,0 +1,107 @@
+:root {
+  /* Color Palette diekstrak dari referensi SEKALA VISION */
+  --bg: #020708;
+  --bg-elevated: #000f0b;
+  --bg-surface: #00211a;
+  --emerald-mid: #0e463a;
+  --emerald-glow: #1b6556;
+  --accent: #7ba49b;
+  --accent-bright: #a6c9c1;
+  --accent-soft: rgba(123, 164, 155, 0.16);
+
+  --white: #ffffff;
+  --ink: #020708;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a8bbb6;
+  --text-muted: #6c847f;
+  --border: rgba(123, 164, 155, 0.18);
+  --border-strong: rgba(123, 164, 155, 0.4);
+
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-display: 'Bodoni Moda', 'Cormorant Garamond', Georgia, serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --container-max: 1240px;
+  --header-height: 76px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+.container {
+  width: min(var(--container-max), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 66px;
+  }
+
+  .container {
+    width: calc(100% - 32px);
+  }
+}
